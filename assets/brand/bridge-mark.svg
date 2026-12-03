@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<title>AI Bridge Manager</title>
+<rect x="8" y="8" width="240" height="240" rx="54" fill="#16283d"/>
+<path d="M54 157 A74 93 0 0 1 202 157 M54 151 V191 M202 151 V191" fill="none" stroke="#eefaf7" stroke-width="18"/>
+<path d="M78 89 V154 M111 67 V154 M145 67 V154 M178 89 V154" stroke="#eefaf7" stroke-width="6"/>
+<path d="M39 157 H217" stroke="#59d6b0" stroke-width="16" stroke-linecap="round"/>
+</svg>
